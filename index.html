@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leonardo &amp; Natacha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__panel">
+        <p class="hero__eyebrow">
+          <span class="hero__heart" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="presentation" focusable="false">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.74 0 3.41 1.01 4.22 2.5C11.53 5.01 13.2 4 14.94 4 17.43 4 19.43 6 19.43 8.5c0 3.78-3.4 6.86-8.55 11.53z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          Leonardo &amp; Natacha
+        </p>
+        <h1>Um brinde ao nosso grande dia</h1>
+        <p class="hero__lead">
+          Celebre conosco o início de nossa jornada juntos. Sua presença é o maior presente, mas se desejar
+          nos presentear, preparamos tudo com carinho.
+        </p>
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <span class="hero__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M7 2v3M17 2v3M4.5 9h15M6 5h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <div>
+              <p class="meta-label">Data</p>
+              <p class="meta-value">25 de Abril, 2026</p>
+            </div>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 21s7-6.2 7-11.2A7 7 0 0 0 12 3a7 7 0 0 0-7 6.8C5 14.8 12 21 12 21z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="12" cy="9.5" r="2" fill="currentColor" />
+              </svg>
+            </span>
+            <div>
+              <p class="meta-label">Local</p>
+              <p class="meta-value">Buffet Alameda 7</p>
+            </div>
+          </div>
+        </div>
+        <address class="hero__address">
+          Alameda São Caetano, 7 - Santa Paula<br />
+          São Caetano do Sul - SP, 09560-050
+        </address>
+        <h2 id="countdown-title" class="sr-only">Contagem regressiva</h2>
+        <div class="hero__countdown" aria-labelledby="countdown-title">
+          <article class="countdown__item">
+            <p class="countdown__value" data-unit="days">149</p>
+            <p class="countdown__label">Dias</p>
+          </article>
+          <article class="countdown__item">
+            <p class="countdown__value" data-unit="hours">11</p>
+            <p class="countdown__label">Horas</p>
+          </article>
+          <article class="countdown__item">
+            <p class="countdown__value" data-unit="minutes">50</p>
+            <p class="countdown__label">Minutos</p>
+          </article>
+          <article class="countdown__item">
+            <p class="countdown__value" data-unit="seconds">36</p>
+            <p class="countdown__label">Segundos</p>
+          </article>
+        </div>
+        <div class="hero__actions">
+          <button class="btn" data-scroll="gifts">Lista de presentes</button>
+          <button class="btn" id="confirm-presence">Confirmar presença</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="location" aria-labelledby="location-title">
+        <div class="section-heading">
+          <p class="eyebrow">Buffet Alameda 7</p>
+          <h2 id="location-title">O cenário perfeito para celebrarmos o amor</h2>
+          <p>
+            Esperamos você com o coração aberto para brindar momentos inesquecíveis. Chegue 30 minutos antes para
+            viver cada detalhe.
+          </p>
+        </div>
+        <div class="location__grid">
+          <article class="location-card">
+            <h3>Como chegar</h3>
+            <p>
+              Alameda São Caetano, 7 - Santa Paula<br />
+              São Caetano do Sul - SP, 09560-050
+            </p>
+            <p class="location-card__meta">Estacionamento e vallet disponíveis.</p>
+            <div class="map-embed">
+              <iframe
+                title="Mapa do Buffet Alameda 7"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Alameda+S%C3%A3o+Caetano,+7+-+Santa+Paula,+S%C3%A3o+Caetano+do+Sul+-+SP&output=embed"
+              ></iframe>
+            </div>
+          </article>
+          <article class="location-card">
+            <h3>Recepção e festa</h3>
+            <p>
+              Celebração intimista, decor em terracota e pista animada para festejarmos até o último minuto.
+            </p>
+            <p class="location-card__meta">Dress code sugerido: traje social leve.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gifts" id="gifts" aria-labelledby="gifts-title">
+        <div class="section-heading">
+          <p class="eyebrow">Lista de Presentes</p>
+          <h2 id="gifts-title">Um gesto de carinho via PIX</h2>
+          <p>
+            Escolha um presente, contribua com o valor sugerido e abra o QR Code para finalizar o PIX. Os botões agora
+            estão alinhados para facilitar a escolha.
+          </p>
+        </div>
+        <div class="gifts__grid" id="gift-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.74 0 3.41 1.01 4.22 2.5C11.53 5.01 13.2 4 14.94 4 17.43 4 19.43 6 19.43 8.5c0 3.78-3.4 6.86-8.55 11.53z"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <p>Feito com amor para nosso dia especial</p>
+      <p>Leonardo &amp; Natacha • 2026</p>
+    </footer>
+
+    <dialog id="pix-modal" class="modal">
+      <div class="modal__content">
+        <button class="modal__close" aria-label="Fechar" data-close>&times;</button>
+        <p class="eyebrow">Presente via PIX</p>
+        <h3>Escaneie ou copie a chave</h3>
+        <p class="modal__gift" id="modal-gift">
+          Escaneie o QR Code ou copie a chave PIX para realizar a transferência. Sua generosidade significa muito para
+          nós! ❤️
+        </p>
+        <img src="assets/pix-qrcode.svg" alt="QR Code para PIX" class="modal__qr" />
+        <div class="pix-key">
+          <code id="pix-key">pix.leonardo.natacha@email.com</code>
+          <button class="btn btn--ghost" id="copy-key">Copiar chave</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
